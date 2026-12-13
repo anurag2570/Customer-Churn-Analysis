@@ -141,7 +141,7 @@ Customer-Churn-Analysis/
 │   ├── analysis.py
 │   └── import_to_mysql.py
 │
-├── notebooks/
+├── notebook/
 │   └── data_analysis.ipynb
 │
 ├── sql/
