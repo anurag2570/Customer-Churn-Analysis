@@ -9,7 +9,7 @@ print("CSV loaded:", len(df), "rows")
 connection_url = URL.create(
     drivername="mysql+pymysql",
     username="root",
-    password="Anurag@2004",
+    password="-----------",
     host="127.0.0.1",
     port=3306,
     database="customer_churn_db"
